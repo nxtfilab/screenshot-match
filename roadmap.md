@@ -14,3 +14,13 @@ The application's prior production phases are marked complete based on the owner
 - [x] Deployment documentation and literal-secret scan completed; Netlify-targeted build passed.
 - [ ] User two-account browser verification — requires the owner to exercise both accounts against the deployed application.
 - [ ] Netlify deployment — requires a Netlify site, secure runtime variables, deployment, and live endpoint verification.
+
+## Programme configuration request
+
+- [ ] Replace the starter application with the uploaded application and preserve its existing authentication and baseline import.
+- [ ] Verify the imported application preview and complete deployment documentation in this workspace.
+- [ ] Add programme settings table and secure admin-only date-shift function to the existing backend.
+- [ ] Add the admin start-date picker and optional date-shift checkbox on Settings.
+- [ ] Read the configured start date and recalculate dates on Dashboard.
+- [ ] Verify rules with tests and verify the updated archive build.
+- [ ] Apply and verify the database change — blocked until the existing backend is connected to this workspace; do not provision a replacement database.
