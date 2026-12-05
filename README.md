@@ -1,12 +1,12 @@
-# Screenshot Match
+# NXTFi Operations Hub
 
-Implement exactly the screenshot and nothing else
+https://ops.nxtfi.ink
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/2c116393-b462-4afd-b353-3aea07965002).
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/098b1c3a-008f-4b36-9b08-571d2c2ee15b).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
 - **Stay in sync**: every change made in Lovable is committed straight to this repository.

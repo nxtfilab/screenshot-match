@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Preserve imported authentication and baseline/server functions; programme configuration uses a separate authenticated server-function module so the existing security boundary stays unchanged.
+- Programme saves use one admin-authorized PostgreSQL transaction with row locking and stale-date detection so date shifts cannot partially apply or compound concurrent saves.
+- Keep unapplied programme SQL in docs/sql until the existing database is connected; never provision or replay a replacement baseline schema.

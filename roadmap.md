@@ -1,26 +1,15 @@
 # Roadmap
 
-Scope: deployment handoff for the supplied application archive; no UI, route, server-function, authentication, or database changes.
+Preserve the uploaded application's UI, routes, authentication, server functions, and baseline import except for the requested programme configuration additions. Do not provision a replacement database.
 
-The application's prior production phases are marked complete based on the owner's supplied production-completion statement, not a fresh verification of the live backend in this workspace.
-
-- [x] Phase 1 — database, roles, and baseline completed (owner-reported).
-- [x] Phase 2 — server functions completed (owner-reported); source preserved unchanged.
-- [x] Phase 3 — navigation and access views completed (owner-reported); source preserved unchanged.
-- [x] Phase 4 — dashboard completed (owner-reported); source preserved unchanged.
-- [x] Phase 5 — operational screens and workflows completed (owner-reported); source preserved unchanged.
-- [x] Phase 6 — reminders and email implementation completed (owner-reported); existing provider and schedule preserved.
-- [x] Phase 7 — artifact build passed with zero errors; 9 existing tests passed.
-- [x] Deployment documentation and literal-secret scan completed; Netlify-targeted build passed.
-- [ ] User two-account browser verification — requires the owner to exercise both accounts against the deployed application.
-- [ ] Netlify deployment — requires a Netlify site, secure runtime variables, deployment, and live endpoint verification.
-
-## Programme configuration request
-
-- [ ] Replace the starter application with the uploaded application and preserve its existing authentication and baseline import.
-- [ ] Verify the imported application preview and complete deployment documentation in this workspace.
-- [ ] Add programme settings table and secure admin-only date-shift function to the existing backend.
-- [ ] Add the admin start-date picker and optional date-shift checkbox on Settings.
-- [ ] Read the configured start date and recalculate dates on Dashboard.
-- [ ] Verify rules with tests and verify the updated archive build.
-- [ ] Apply and verify the database change — blocked until the existing backend is connected to this workspace; do not provision a replacement database.
+- [x] Replace starter source and configuration with the uploaded application (original migration import requires connected database tooling).
+- [x] Deployment guide, original archive build, nine tests, and literal-secret scan completed previously.
+- [ ] Add programme settings SQL and secure atomic admin-only date-shifting function.
+- [ ] Add admin Settings date picker, save action, and optional date-shift checkbox.
+- [ ] Read configured start date and calculate Dubai working-day countdown on Dashboard.
+- [ ] Test programme configuration permissions and date calculations; verify updated application build.
+- [x] Explain existing database connection: Settings → General → External Supabase → Connect; select the existing production project, not a new database.
+- [ ] Apply and verify programme settings on the existing database — waiting for the user's existing project connection.
+- [ ] Verify save/read-back and date shifting in a signed-in admin browser session — waiting for existing backend access and a usable account.
+- [ ] User two-account browser verification — requires both existing accounts.
+- [ ] Netlify deployment and live cron/email verification — requires a Netlify deployment and secure runtime variables.
